@@ -1,0 +1,1 @@
+"""Copilot Workshop Python Samples"""
